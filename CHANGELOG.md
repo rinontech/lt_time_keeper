@@ -44,6 +44,6 @@
 - PWA 対応（Service Worker による事前キャッシュとオフライン起動、manifest、アイコン一式、OGP 画像）
 - 新しい版を検知して再読み込みを促す、更新のお知らせ（S01f）
 
-[Unreleased]: https://github.com/rinfromniigata/lt_time_keeper/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/rinfromniigata/lt_time_keeper/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/rinfromniigata/lt_time_keeper/releases/tag/v0.1.0
+[Unreleased]: https://github.com/rinontech/lt_time_keeper/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/rinontech/lt_time_keeper/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/rinontech/lt_time_keeper/releases/tag/v0.1.0

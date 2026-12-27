@@ -329,7 +329,7 @@ v0.2.0 の仕様変更（`roadmap/development/261016195942_change_v0_2_0_update.
 
 - プロジェクト名：`lt_time_keeper`
 - アプリの表示名：LTタイムキーパー（英語 LT Timekeeper、中国語 LT 计时器）
-- リポジトリ：https://github.com/rinfromniigata/lt_time_keeper
+- リポジトリ：https://github.com/rinontech/lt_time_keeper
 - 識別子：`com.rinontech.lt-time-keeper`。PWA マニフェストの `id` などに使う
 - 公開URL：https://lt.rinontech.com/
 - 個人用
