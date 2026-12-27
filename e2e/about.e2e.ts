@@ -44,8 +44,8 @@ test.describe('S05b アプリ情報', () => {
 		await expect(dialog.locator('svg.about-icon use')).toHaveAttribute('href', '#ic-brand');
 
 		// ソースコードのリンクは新しいタブで開く（アプリの画面から離れない）
-		const source = dialog.getByRole('link', { name: 'github.com/rinfromniigata/lt_time_keeper' });
-		await expect(source).toHaveAttribute('href', 'https://github.com/rinfromniigata/lt_time_keeper');
+		const source = dialog.getByRole('link', { name: 'github.com/rinontech/lt_time_keeper' });
+		await expect(source).toHaveAttribute('href', 'https://github.com/rinontech/lt_time_keeper');
 		await expect(source).toHaveAttribute('target', '_blank');
 		await expect(source).toHaveAttribute('rel', /noopener/);
 

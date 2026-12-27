@@ -7,9 +7,9 @@
 	// 環境設定の「アプリ情報」タブ（S05b）。プライバシーポリシー（S05c）へは onprivacy で切り替える
 	let { onprivacy }: { onprivacy: () => void } = $props();
 
-	const SOURCE_URL = 'https://github.com/rinfromniigata/lt_time_keeper';
+	const SOURCE_URL = 'https://github.com/rinontech/lt_time_keeper';
 	// 言語によらない固有の表記（辞書に入れない）
-	const SOURCE_LABEL = 'github.com/rinfromniigata/lt_time_keeper';
+	const SOURCE_LABEL = 'github.com/rinontech/lt_time_keeper';
 	const LICENSE_NAME = 'Apache License 2.0';
 
 	// 使用しているオープンソースソフトウェア。ビルド時に作った oss.json（同じオリジン。オフラインでは SW のキャッシュから返る）を読む。

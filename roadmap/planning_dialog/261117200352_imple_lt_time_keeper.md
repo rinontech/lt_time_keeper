@@ -284,7 +284,7 @@ export class Session {
 - タブ（`prefs.tab.general`・`sound`・`about`）は WAI-ARIA の tabs（左右キーで移動）。開くたびに「一般」から始める
 - 一般（S05）：言語（セグメント、`LOCALE_NAMES`）、表示テーマ（セグメント）、終了の確認（チェックボックス）
 - 音（S05a）：音量（スライダーと割合の表示）、鳴らしてみる、振動（`VibrationRinger.isSupported()` のときだけ）
-- アプリ情報（S05b）：アイコン（スプライトの `ic-brand`）、アプリ名、ひとこと説明、バージョン、ソースコード（`https://github.com/rinfromniigata/lt_time_keeper`）、ライセンス、OSS一覧、プライバシーポリシーへの入口
+- アプリ情報（S05b）：アイコン（スプライトの `ic-brand`）、アプリ名、ひとこと説明、バージョン、ソースコード（`https://github.com/rinontech/lt_time_keeper`）、ライセンス、OSS一覧、プライバシーポリシーへの入口
   - バージョンは `vite.config.ts` の `define` で `package.json` の `version` を `__APP_VERSION__` として埋め込む（Service Worker 用の `+ビルド時刻` は付けない）
   - OSS 一覧は `oss.json` を `fetch` して表示する（同じオリジン。オフラインでも SW のキャッシュから返る）。開発サーバーでは空の一覧を返す
 - プライバシーポリシー（S05c）：S05b の中で切り替える下位の表示。タブは「アプリ情報」のまま、左上の「アプリ情報」（`i-back`）で S05b に戻る。`{version}` には `__APP_VERSION__` を入れる
